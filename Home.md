@@ -1,1 +1,2 @@
+- [Algorithm](https://github.com/TarosGitHub/ImageProcessingLab/wiki/Algorithm)
 - [OpenCV](https://github.com/TarosGitHub/ImageProcessingLab/wiki/OpenCV)
